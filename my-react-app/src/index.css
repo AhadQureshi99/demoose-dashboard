@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
+    sans-serif;
+}
+
+/* Minimal, clean scrollbars - only visible on hover */
+html {
+  scrollbar-width: none; /* Firefox: hide by default */
+  scrollbar-color: #555 #1f1f1f;
+}
+
+html:hover {
+  scrollbar-width: thin; /* Firefox: show when page is hovered */
+}
+
+/* Chrome, Edge, Safari: hide by default, show on page hover */
+html::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+html:hover::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #1f1f1f;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border-radius: 999px;
+}
